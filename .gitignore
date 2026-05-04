@@ -1,0 +1,23 @@
+# Build outputs
+out/
+build/
+
+# Binaries
+*.o
+*.axf
+*.elf
+*.bin
+*.log
+
+# Toolchains (VERY IMPORTANT)
+tools/
+
+# Archives
+*.zip
+*.tar
+*.bz2
+
+# OS / misc
+*.exe
+*.dll
+.vscode/
